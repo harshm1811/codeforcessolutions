@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 182 | 24 |
+| 183 | 24 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (2)
-- [Uncategorized](#uncategorized) (20)
+- [Uncategorized](#uncategorized) (21)
 - [binary search](#binary-search) (12)
 - [brute force](#brute-force) (24)
 - [constructive algorithms](#constructive-algorithms) (17)
@@ -65,6 +65,7 @@
 | 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/harshm1811/codeforcessolutions/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
 | 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/harshm1811/codeforcessolutions/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
 | 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/harshm1811/codeforcessolutions/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.cpp) |
+| 2301C | [Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/harshm1811/codeforcessolutions/blob/HEAD/2301/C%20-%20Learning%20Bitwise%20Operations/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/harshm1811/codeforcessolutions/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/harshm1811/codeforcessolutions/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/harshm1811/codeforcessolutions/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
